@@ -1,0 +1,12 @@
+---
+title: "What counts as an error in nonword reading? A methods study of acquired phonological dyslexia"
+authors: "Tree, J. J., Zakharchenko, V., Jones, A. L., & Jones, B. A."
+year: 2026
+date: 2026-09-24
+pub-journal: "Cortex"
+volume: "205"
+pages: "241-254"
+doi: "10.1016/j.cortex.2026.09.012"
+pdf: "assets/papers/2026/treeetal2026.pdf"
+categories: [applied]
+---

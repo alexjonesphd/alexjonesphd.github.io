@@ -1,0 +1,12 @@
+---
+title: "Social judgments of faces across world regions are predicted better by distinctiveness than masculinity"
+authors: "Shiramizu, V., Dong, J., Leger, K., Lee, A. J., Jones, A. L., Rafiee, Y., Elliott, Z., DeBruine, L. M., & Jones, B. C."
+year: 2027
+date: 2026-11-22
+pub-journal: "Evolution and Human Behavior"
+volume: "48"
+pages: "107011"
+doi: "10.1016/j.evolhumbehav.2026.107011"
+pdf: "assets/papers/2027/shiramizuetal2027.pdf"
+categories: [perception]
+---
